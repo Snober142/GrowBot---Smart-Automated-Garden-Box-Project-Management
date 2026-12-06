@@ -1,5 +1,7 @@
 🌱**GrowBot – Smart Automated Garden Box**
 **Overview**
+
+
 GrowBot is a project management case study for the development of a smart automated garden box designed to support plant growth through monitoring and automation. This project was created to apply Agile and PMI project management principles while developing project planning, stakeholder management, risk assessment, and progress-tracking skills.
 
 **Project Objectives**
